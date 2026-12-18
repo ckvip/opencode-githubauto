@@ -1,0 +1,6 @@
+id = "githubauto"
+name = "GitHubAuto"
+version = "0.3.0"
+contract = "1.20"
+description = "Fill in and validate the GitHub and npm tokens used for one-click plugin publishing"
+capabilities = ["server-write"]
