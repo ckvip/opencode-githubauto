@@ -1,0 +1,40 @@
+{
+  "name": "opencode-githubauto",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "GitHubAuto: one-click publish OpenCode plugins to GitHub, npm and OpenDock, with token settings and validation.",
+  "exports": {
+    ".": "./index.ts",
+    "./rpc": "./rpc.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "index.ts",
+    "rpc.ts",
+    "gui",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode-plugin",
+    "opencode",
+    "github",
+    "publish",
+    "release",
+    "npm",
+    "opendock",
+    "automation"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ckvip/opencode-githubauto.git"
+  },
+  "homepage": "https://github.com/ckvip/opencode-githubauto#readme",
+  "bugs": {
+    "url": "https://github.com/ckvip/opencode-githubauto/issues"
+  },
+  "engines": {
+    "opencode": ">=2.0.0"
+  }
+}
